@@ -44,3 +44,30 @@ function getFiltered() {
         return categoryMatch && stockMatch;
     });
 }
+
+
+// вывод каталога
+function renderCatalog() {
+    var filtered = getFiltered();
+    var html = "";
+
+    if (filtered.length === 0) {
+        catalogDiv.innerHTML = '<p class="empty">Оборудование не найдено</p>';
+        return;
+    }
+
+    for (var i = 0; i < filtered.length; i++) {
+        var item = filtered[i];
+        var statusText = item.inStock ? "В наличии" : "Выдано";
+        var statusClass = item.inStock ? "status-in" : "status-out";
+
+        html += '<div class="row">' +
+                    '<span class="name">' + item.name + '</span>' +
+                    '<span class="code">' + item.code + '</span>' +
+                    '<span class="category">' + item.category + '</span>' +
+                    '<span class="' + statusClass + '">' + statusText + '</span>' +
+                '</div>';
+    }
+
+    catalogDiv.innerHTML = html;
+}
