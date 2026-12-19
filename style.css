@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f4f4;
+    margin: 0;
+    padding: 30px;
+    color: #222;
+}
+
+.container {
+    width: 700px;
+     margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px 30px;
+    border: 1px solid #d1e2e2;
+    border-radius: 6px;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.filters {
+    margin-bottom: 20px;
+     font-size: 14px;
+}
+
+.filters label {
+    margin-right: 8px;
+}
+
+select {
+    padding: 5px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.check-label {
+    margin-left: 15px;
+}
+
+.catalog {
+    border-top: 1px solid #ccc;
+}
+
+.row {
+    display: flex;
+    padding: 12px 0;
+    border-bottom: 1px solid #ccc;
+    font-size: 14px;
+}
+
+.row span {
+    flex: 1;
+}
+
+.row .name {
+    font-weight: bold;
+}
+
+.status-in {
+    color: rgb(105, 200, 105);
+    font-weight: bold;
+}
+
+.status-out {
+    color: rgb(245, 104, 104);
+    font-weight: bold;
+}
+
+
+.empty {
+     color: #828282;
+    font-size: 14px;
+    padding: 12px 0;
+}
+
+button {
+    padding: 6px 14px;
+    background-color: #2a9d8f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #21867a;
+}
+
+.names-block {
+    margin: 20px 0;
+}
+
+.names-result {
+      margin-top: 10px;
+    font-size: 13px;
+    color: #777;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+
+.search-block h2 {
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.search-row {
+     margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.search-row input {
+    padding: 5px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+    font-size: 14px;
+    width: 120px;
+    margin: 0 10px;
+}
+
+.search-result {
+    background-color: #eef1f2;
+    padding: 12px;
+     border-radius: 4px;
+    font-size: 14px;
+    min-height: 50px;
+}
+
+.search-result strong {
+display: block;
+    margin-bottom: 4px;
+}
