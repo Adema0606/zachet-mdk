@@ -17,3 +17,18 @@ var codeInput = document.getElementById("codeInput");
 var searchBtn = document.getElementById("searchBtn");
 var searchResult = document.getElementById("searchResult");
 
+
+var added = [];
+
+for (var i = 0; i < equipment.length; i++) {
+    var cat = equipment[i].category;
+
+    if (added.indexOf(cat) === -1) {
+        added.push(cat);
+
+        var option = document.createElement("option");
+        option.value = cat;
+        option.textContent = cat;
+        categorySelect.appendChild(option);
+    }
+}
