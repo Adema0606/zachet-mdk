@@ -1,0 +1,12 @@
+# ─────── ШАГ 0: настройка (1 раз на компьютере) ───────
+git config --global user.name "Adema0606"
+git config --global user.email "adema.ustabayeva@mail.ru"
+
+# ─────── ШАГ 1: в папке проекта ───────
+cd путь/к/папке/с/проектом
+git init
+git add .
+git commit -m "Список фильмов Что посмотреть"
+git branch -M main
+git remote add origin https://github.com/Adema0606/my-site.git
+git push -u origin main
