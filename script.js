@@ -92,3 +92,25 @@ showNamesBtn.addEventListener("click", function() {
 
     namesResult.textContent = names.join(", ");
 });
+
+
+// поиск по коду
+searchBtn.addEventListener("click", function() {
+    var code = codeInput.value;
+
+    var found = equipment.find(function(item) {
+        return item.code === code;
+    });
+
+    if (found) {
+        searchResult.innerHTML =
+            "<strong>" + found.name + "</strong>" +
+            found.description;
+    } else {
+        searchResult.textContent = "Предмет с таким кодом не найден";
+    }
+});
+
+
+
+renderCatalog();
