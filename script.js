@@ -32,3 +32,15 @@ for (var i = 0; i < equipment.length; i++) {
         categorySelect.appendChild(option);
     }
 }
+
+
+function getFiltered() {
+    var selectedCategory = categorySelect.value;
+    var onlyInStock = inStockCheckbox.checked;
+
+    return equipment.filter(function(item) {
+        var categoryMatch = selectedCategory === "all" || item.category === selectedCategory;
+        var stockMatch = !onlyInStock || item.inStock;
+        return categoryMatch && stockMatch;
+    });
+}
