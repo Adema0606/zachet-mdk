@@ -49,27 +49,30 @@ function getFiltered() {
 // вывод каталога
 function renderCatalog() {
     var filtered = getFiltered();
-    var html = "";
+    catalogDiv.innerHTML = "";
 
     if (filtered.length === 0) {
         catalogDiv.innerHTML = '<p class="empty">Оборудование не найдено</p>';
         return;
     }
 
+    var template = document.getElementById("rowTemplate");
+
     for (var i = 0; i < filtered.length; i++) {
         var item = filtered[i];
-        var statusText = item.inStock ? "В наличии" : "Выдано";
-        var statusClass = item.inStock ? "status-in" : "status-out";
+        var clone = template.cloneNode(true);
+        clone.style.display = "block";
 
-        html += '<div class="row">' +
-                    '<span class="name">' + item.name + '</span>' +
-                    '<span class="code">' + item.code + '</span>' +
-                    '<span class="category">' + item.category + '</span>' +
-                    '<span class="' + statusClass + '">' + statusText + '</span>' +
-                '</div>';
+        clone.querySelector(".name").textContent = item.name;
+        clone.querySelector(".code").textContent = item.code;
+        clone.querySelector(".category").textContent = item.category;
+
+        var statusSpan = clone.querySelector(".status");
+        statusSpan.textContent = item.inStock ? "В наличии" : "Выдано";
+        statusSpan.className = "status " + (item.inStock ? "status-in" : "status-out");
+
+        catalogDiv.appendChild(clone);
     }
-
-    catalogDiv.innerHTML = html;
 }
 
 
