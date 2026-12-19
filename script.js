@@ -6,3 +6,14 @@ var equipment = [
     { name: "Монитор", code: "M-19", category: "Экраны", inStock: true, description: "Монитор 24 дюйма для работы." },
     { name: "Робот-пылесос", code: "R-05", category: "Техника", inStock: false, description: "Автоматический пылесос для уборки." }
 ];
+
+// элементы страницы
+var categorySelect = document.getElementById("categorySelect");
+var inStockCheckbox = document.getElementById("inStockCheckbox");
+var catalogDiv = document.getElementById("catalog");
+var showNamesBtn = document.getElementById("showNamesBtn");
+var namesResult = document.getElementById("namesResult");
+var codeInput = document.getElementById("codeInput");
+var searchBtn = document.getElementById("searchBtn");
+var searchResult = document.getElementById("searchResult");
+
