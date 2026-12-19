@@ -71,3 +71,24 @@ function renderCatalog() {
 
     catalogDiv.innerHTML = html;
 }
+
+
+// фильтры
+categorySelect.addEventListener("change", renderCatalog);
+inStockCheckbox.addEventListener("change", renderCatalog);
+
+
+showNamesBtn.addEventListener("click", function() {
+    var filtered = getFiltered();
+
+    if (filtered.length === 0) {
+        namesResult.textContent = "Оборудование не найдено";
+        return;
+    }
+
+    var names = filtered.map(function(item) {
+        return item.name;
+    });
+
+    namesResult.textContent = names.join(", ");
+});
